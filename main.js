@@ -6,8 +6,14 @@
 
 const CHANNEL = "155影视";
 const API_PATH = "/api.php/provide/vod/";
-const API_BASES = ["https://155api.com", "https://155zy2.com", "https://155zy.com"];
-const SITE_BASES = ["https://155zy2.com", "https://155zy.com"];
+const API_BASES = [
+  "https://155api.com",
+  "https://155zy.com"
+];
+const SITE_BASES = [
+  "https://155api.com",
+  "https://155zy.com"
+];
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36";
 const RESPONSE_LIMIT = 12 * 1024 * 1024;

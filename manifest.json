@@ -1,20 +1,20 @@
 {
   "id": "155zy",
-  "name": "155影视·261207更新",
-  "version": "1.0.0",
-  "description": "155影视 · MacCMS 采集接口 · 分类/搜索/详情/直连播放 · 主备域名自动切换 · 更新日期261207",
+  "name": "155影视·261210更新",
+  "version": "1.0.1",
+  "description": "155影视 · MacCMS 采集接口 · 分类/搜索/详情/直连播放 · 主备域名自动切换 · 更新日期261210",
   "runtime": "js",
   "api": 1,
   "adult": true,
   "hosts": [
+    "155api.com",
     "155zy2.com",
     "155zy.com",
-    "155api.com",
     "www.155jx.com"
   ],
   "capabilities": [
     "search"
   ],
-  "baseUrl": "https://155zy2.com",
+  "baseUrl": "https://155api.com",
   "allowEmptyCatalog": true
 }
